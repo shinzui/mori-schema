@@ -16,6 +16,7 @@ let AgentHint = ./records/AgentHint.dhall
 let Skill = ./records/Skill.dhall
 let Subagent = ./records/Subagent.dhall
 let DocRef = ./records/DocRef.dhall
+let SeihouCatalog = ./records/SeihouCatalog.dhall
 let SeihouTemplate = ./records/SeihouTemplate.dhall
 let OkfBundle = ./records/OkfBundle.dhall
 let OkfProfile = ./records/OkfProfile.dhall
@@ -69,6 +70,9 @@ let ProjectType =
         -- Seihou templates (scaffold modules) this project ships for
         -- other consumers. See records/SeihouTemplate.dhall.
 
+      , seihouCatalog : Optional SeihouCatalog.Type
+        -- Opt in to the typed Seihou artifact catalog.
+
       , okfBundles : List OkfBundle.Type
         -- OKF knowledge bundles owned by this project. Distinct from
         -- `bundles` (PackageBundle): these are Markdown knowledge bundles.
@@ -94,6 +98,7 @@ let projectDefault =
       , standardRefs = [] : List MoriRef.Type
       , docs = [] : List DocRef.Type
       , templates = [] : List SeihouTemplate.Type
+      , seihouCatalog = None SeihouCatalog.Type
       , okfBundles = [] : List OkfBundle.Type
       , profiles = [] : List OkfProfile.Type
       }

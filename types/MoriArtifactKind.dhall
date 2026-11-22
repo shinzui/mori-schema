@@ -23,6 +23,12 @@
 -- Api                apis                 api
 -- Cookbook           cookbook             cookbook
 -- Template           templates            template
+-- SeihouModule       seihou/modules       smod
+-- SeihouRecipe       seihou/recipes       srecipe
+-- SeihouBlueprint    seihou/blueprints    sblueprint
+-- SeihouPrompt       seihou/prompts       sprompt
+-- SeihouJudgement    seihou/judgements    sjudgement
+-- SeihouMigration    seihou/migrations    smigration
 -- MasterPlan         masterplans          masterplan
 -- ExecPlan           plans                plan
 -- OkfBundle          okf                  okf
@@ -79,6 +85,12 @@
 | Api
 | Cookbook
 | Template
+| SeihouModule
+| SeihouRecipe
+| SeihouBlueprint
+| SeihouPrompt
+| SeihouJudgement
+| SeihouMigration
 | MasterPlan
 | ExecPlan
 | OkfBundle

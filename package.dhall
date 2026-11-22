@@ -82,6 +82,9 @@ let Skill = ./records/Skill.dhall
 
 let Subagent = ./records/Subagent.dhall
 
+let SeihouArtifactKind = ./types/SeihouArtifactKind.dhall
+let SeihouArtifact = ./records/SeihouArtifact.dhall
+let SeihouCatalog = ./records/SeihouCatalog.dhall
 let SeihouTemplate = ./records/SeihouTemplate.dhall
 
 let OkfBundle = ./records/OkfBundle.dhall
@@ -209,6 +212,9 @@ in  { -- Types
     , Skill
     , Subagent
     , SeihouTemplate
+    , SeihouArtifactKind
+    , SeihouArtifact
+    , SeihouCatalog
     , OkfBundle
     , PinnedImport
     , OkfProfile
