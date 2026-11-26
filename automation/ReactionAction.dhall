@@ -13,10 +13,13 @@ let SignalAction = ./SignalAction.dhall
 
 let DecisionAction = ./DecisionAction.dhall
 
+let KoteiAction = ./KoteiAction.dhall
+
 in  < RunCommand : RunCommandAction.Type
     | EmitEvent : EmitEventAction.Type
     | Notify : NotifyAction.Type
     | Schedule : ScheduleAction.Type
     | Signal : SignalAction.Type
     | Decision : DecisionAction.Type
+    | Kotei : KoteiAction.Type
     >

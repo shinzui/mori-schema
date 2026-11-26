@@ -159,6 +159,8 @@ let SignalAction = ./automation/SignalAction.dhall
 
 let DecisionAction = ./automation/DecisionAction.dhall
 
+let KoteiAction = ./automation/KoteiAction.dhall
+
 let DecisionRoute = ./automation/DecisionRoute.dhall
 
 let ScheduleAction = ./automation/ScheduleAction.dhall
@@ -253,6 +255,7 @@ in  { -- Types
     , NotifyAction
     , SignalAction
     , DecisionAction
+    , KoteiAction
     , DecisionRoute
     , ScheduleAction
     , ExecutionPolicy
