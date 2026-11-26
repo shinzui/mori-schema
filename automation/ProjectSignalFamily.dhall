@@ -37,4 +37,5 @@
 | AuditReceipt
 | KeiroService
 | KeiroNode
+| SeihouCatalog
 >

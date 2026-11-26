@@ -32,4 +32,5 @@
 | DddDurableWorkflowArtifact
 | KeiroServiceArtifact
 | KeiroNodeArtifact
+| SeihouCatalogArtifact
 >
