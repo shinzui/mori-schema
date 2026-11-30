@@ -9,6 +9,9 @@ let ProjectSignalAction = ./ProjectSignalAction.dhall
 
 let ProjectArtifactKind = ./ProjectArtifactKind.dhall
 
+-- A present filter selects OKF concept facts and opts an app into their delivery.
+let OkfConceptSelector = { bundleNames : List Text, conceptTypes : List Text }
+
 let ProjectSelectorType =
       { name : Text
       , aggregates : List ProjectSignalAggregate
@@ -19,6 +22,7 @@ let ProjectSelectorType =
       , projectIds : List Text
       , references : List Text
       , includeImported : Bool
+      , okfConcepts : Optional OkfConceptSelector
       }
 
 let ProjectSelectorInput = { name : Text }
@@ -32,6 +36,7 @@ let projectSelectorDefault =
       , projectIds = [] : List Text
       , references = [] : List Text
       , includeImported = False
+      , okfConcepts = None OkfConceptSelector
       }
 
 let mkProjectSelector =
