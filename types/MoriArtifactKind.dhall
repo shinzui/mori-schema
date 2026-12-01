@@ -1,5 +1,5 @@
 -- MoriArtifactKind.dhall
--- Union over the forty-two artifact kinds carried by a canonical
+-- Union over the artifact kinds carried by a canonical
 -- mori:// reference. The order of the arms is part of the public
 -- contract: Haskell mirrors derive Bounded/Enum and rely on it, so new
 -- kinds are APPENDED and existing arms are never reordered or removed.
@@ -63,6 +63,7 @@
 -- KeiroProjectionOwner    keiro/projection-owners    keiro-projection-owner
 -- KeiroProjectionRevision keiro/projection-revisions keiro-projection-revision
 -- KeiroExternalRead       keiro/external-reads       keiro-external-read
+-- Publication             publications              publication
 --
 -- Not every segment pluralises: cookbook, okf, radar and glossary are
 -- mass nouns. The ten ddd/* kinds take a two-segment path; the bare
@@ -71,11 +72,12 @@
 -- <service> for KeiroService and <service>/<name> for every other kind,
 -- because one repository may declare several keiro services.
 --
--- Three kinds accept a nested sub-key that this type cannot express,
+-- Four kinds accept a nested sub-key that this type cannot express,
 -- because MoriRef has no sub-key field: an OKF concept
 -- (okf/<bundle>/concepts/<id>), a checklist step
--- (checklists/<key>/steps/<step>) and a DDD flow step
--- (ddd/flows/<key>/steps/<n>). Those references travel as canonical Text
+-- (checklists/<key>/steps/<step>), a DDD flow step
+-- (ddd/flows/<key>/steps/<n>), and a pinned publication revision
+-- (publications/<slug>/revisions/<n>). Those references travel as canonical Text
 -- in a DocLocation.Canonical arm rather than as a typed MoriRef.
 < Doc
 | Package
@@ -125,4 +127,5 @@
 | KeiroProjectionOwner
 | KeiroProjectionRevision
 | KeiroExternalRead
+| Publication
 >
